@@ -1,0 +1,1085 @@
+{
+  "version": 1,
+  "description": "Curated opening repertoire, counter-lines, and initial weights for KillerBot. Use `python book.py learn games.pgn` to update stats from real games.",
+  "openings": [
+    {
+      "eco": "C50",
+      "name": "Italian Game (Giuoco Piano)",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Bc5",
+        "c3",
+        "Nf6",
+        "d3"
+      ],
+      "counter_to": "1...e5 2...Nc6",
+      "plan": "Rapid development aiming at f7, central expansion with c3+d4, and safe castling."
+    },
+    {
+      "eco": "C57",
+      "name": "Italian Game (Fried Liver Setup)",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Nf6",
+        "Ng5",
+        "d5",
+        "exd5",
+        "Nxd5",
+        "Nxf7",
+        "Kxf7",
+        "Qf3+"
+      ],
+      "counter_to": "Two Knights Defense (3...Nf6)",
+      "plan": "Punishes 5...Nxd5 directly with tactical threats against f7 and the pinned knight."
+    },
+    {
+      "eco": "C57",
+      "name": "Two Knights Defense (Polerio Counter)",
+      "side": "black",
+      "style": "tactical",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Nf6",
+        "Ng5",
+        "d5",
+        "exd5",
+        "Na5",
+        "Bb5+",
+        "c6",
+        "dxc6",
+        "bxc6"
+      ],
+      "counter_to": "Fried Liver Attack (4.Ng5)",
+      "plan": "Correct counter to Ng5: sacrifice a pawn for fast development and a strong initiative."
+    },
+    {
+      "eco": "C55",
+      "name": "Two Knights (Traxler Counter)",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Nf6",
+        "Ng5",
+        "Bc5"
+      ],
+      "counter_to": "Fried Liver Attack (4.Ng5)",
+      "plan": "Wild counter-gambit targeting f2; use selectively for surprise tactical chaos."
+    },
+    {
+      "eco": "C65",
+      "name": "Ruy Lopez (Berlin/Main)",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bb5",
+        "a6",
+        "Ba4",
+        "Nf6",
+        "O-O",
+        "Be7",
+        "Re1",
+        "b5",
+        "Bb3",
+        "d6",
+        "c3",
+        "O-O"
+      ],
+      "counter_to": "1...e5 2...Nc6",
+      "plan": "Long-term pressure on e5 and the Nc6 defender, building a strong center with c3 and d4."
+    },
+    {
+      "eco": "C67",
+      "name": "Ruy Lopez (Berlin Defense Counter)",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bb5",
+        "Nf6",
+        "O-O",
+        "Nxe4",
+        "d4",
+        "Nd6",
+        "Bxc6",
+        "dxc6",
+        "dxe5",
+        "Nf5"
+      ],
+      "counter_to": "Ruy Lopez (3.Bb5)",
+      "plan": "Neutralizes White's attack early by trading into a notoriously solid endgame."
+    },
+    {
+      "eco": "C45",
+      "name": "Scotch Game",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "d4",
+        "exd4",
+        "Nxd4",
+        "Nf6",
+        "Nxc6",
+        "bxc6",
+        "e5",
+        "Qe7",
+        "Qe2",
+        "Nd5"
+      ],
+      "counter_to": "1...e5 2...Nc6",
+      "plan": "Opens the center immediately on move 3 to seize space and avoid slow Ruy Lopez theory."
+    },
+    {
+      "eco": "C45",
+      "name": "Scotch Game (Bc5 Counter)",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "d4",
+        "exd4",
+        "Nxd4",
+        "Bc5",
+        "Be3",
+        "Qf6",
+        "c3",
+        "Nge7"
+      ],
+      "counter_to": "Scotch Game (3.d4)",
+      "plan": "Active piece counter attacking the d4 knight and developing quickly."
+    },
+    {
+      "eco": "C20",
+      "name": "Wayward Queen Counter (Scholar's Mate Defense)",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "e5",
+        "Qh5",
+        "Nc6",
+        "Bc4",
+        "g6",
+        "Qf3",
+        "Nf6"
+      ],
+      "counter_to": "2.Qh5 Scholar's Mate attempt",
+      "plan": "Defends e5 first with Nc6, then kicks the queen with g6 and blocks f7 with Nf6."
+    },
+    {
+      "eco": "C42",
+      "name": "Petrov Defense vs Stafford Gambit",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nf6",
+        "Nxe5",
+        "Nc6",
+        "Nxc6",
+        "dxc6",
+        "d3",
+        "Bc5",
+        "Be2"
+      ],
+      "counter_to": "Stafford Gambit (3...Nc6)",
+      "plan": "Refutes the Stafford traps cleanly by reinforcing e4 and developing Be2/d3 safely.",
+      "bad_plies": [
+        5
+      ]
+    },
+    {
+      "eco": "B20",
+      "name": "Sicilian Defense (Open - Najdorf)",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "c5",
+        "Nf3",
+        "d6",
+        "d4",
+        "cxd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3",
+        "a6"
+      ],
+      "counter_to": "1.e4",
+      "plan": "Asymmetric fighting counter to 1.e4: prevents Bb5/Nb5 and prepares ...e5 or ...b5."
+    },
+    {
+      "eco": "B50",
+      "name": "Anti-Sicilian (Alapin c3)",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "c5",
+        "c3",
+        "Nf6",
+        "e5",
+        "Nd5",
+        "d4",
+        "cxd4",
+        "Nf3",
+        "Nc6",
+        "cxd4"
+      ],
+      "counter_to": "Sicilian Defense (1...c5)",
+      "plan": "Sidesteps heavy Sicilian Najdorf/Dragon theory and fights for a classic pawn center."
+    },
+    {
+      "eco": "B23",
+      "name": "Anti-Sicilian (Closed/Grand Prix)",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "c5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "Bb5",
+        "Nd4"
+      ],
+      "counter_to": "Sicilian Defense (1...c5)",
+      "plan": "Builds a fast kingside attack with f4 and avoids open tactical lines Black wants."
+    },
+    {
+      "eco": "C00",
+      "name": "French Defense (Advance)",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "e6",
+        "d4",
+        "d5",
+        "e5",
+        "c5",
+        "c3",
+        "Nc6",
+        "Nf3",
+        "Qb6"
+      ],
+      "counter_to": "1.e4",
+      "plan": "Attacks White's pawn chain immediately at d4 with ...c5, ...Nc6, and ...Qb6."
+    },
+    {
+      "eco": "C02",
+      "name": "French Defense (Tarrasch Counter)",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "e4",
+        "e6",
+        "d4",
+        "d5",
+        "Nd2",
+        "Nf6",
+        "e5",
+        "Nfd7",
+        "Bd3",
+        "c5",
+        "c3",
+        "Nc6"
+      ],
+      "counter_to": "French Defense (1...e6)",
+      "plan": "Flexible reply that avoids the Winawer pin and supports the center with c3."
+    },
+    {
+      "eco": "B10",
+      "name": "Caro-Kann Defense (Classical)",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "c6",
+        "d4",
+        "d5",
+        "Nc3",
+        "dxe4",
+        "Nxe4",
+        "Bf5",
+        "Ng3",
+        "Bg6",
+        "h4",
+        "h6"
+      ],
+      "counter_to": "1.e4",
+      "plan": "Ultra-solid structure with the light-squared bishop developed outside the pawn chain."
+    },
+    {
+      "eco": "B12",
+      "name": "Caro-Kann (Advance Counter)",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "c6",
+        "d4",
+        "d5",
+        "e5",
+        "Bf5",
+        "Nf3",
+        "e6",
+        "Be2",
+        "c5",
+        "Be3"
+      ],
+      "counter_to": "Caro-Kann Defense (1...c6)",
+      "plan": "Claims kingside space early and keeps pressure against the c5 counterplay."
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense (Qa5)",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "c6"
+      ],
+      "counter_to": "1.e4",
+      "plan": "Simple immediate central challenge; creates a rock-solid Caro-Kann-like setup."
+    },
+    {
+      "eco": "D06",
+      "name": "Queen's Gambit (Declined)",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "d4",
+        "d5",
+        "c4",
+        "e6",
+        "Nc3",
+        "Nf6",
+        "Bg5",
+        "Be7",
+        "e3",
+        "O-O",
+        "Nf3",
+        "h6"
+      ],
+      "counter_to": "1...d5",
+      "plan": "Offers the c-pawn to fight for full central control and long-term positional pressure."
+    },
+    {
+      "eco": "D10",
+      "name": "Slav Defense",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "d4",
+        "d5",
+        "c4",
+        "c6",
+        "Nf3",
+        "Nf6",
+        "Nc3",
+        "dxc4",
+        "a4",
+        "Bf5"
+      ],
+      "counter_to": "Queen's Gambit (2.c4)",
+      "plan": "Defends d5 without blocking the c8 bishop, keeping solid counterplay."
+    },
+    {
+      "eco": "D00",
+      "name": "London System",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "d4",
+        "d5",
+        "Bf4",
+        "Nf6",
+        "e3",
+        "c5",
+        "c3",
+        "Nc6",
+        "Nd2",
+        "e6",
+        "Ngf3",
+        "Bd6"
+      ],
+      "counter_to": "Any 1...d5 / 1...Nf6",
+      "plan": "Reliable pyramid structure with low blunder risk; easy to play against most setups."
+    },
+    {
+      "eco": "D02",
+      "name": "Anti-London (Early c5 Counter)",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "d4",
+        "d5",
+        "Bf4",
+        "c5",
+        "e3",
+        "Nc6",
+        "c3",
+        "Qb6",
+        "Qb3",
+        "c4"
+      ],
+      "counter_to": "London System (2.Bf4)",
+      "plan": "Punishes White's absent dark-squared bishop on the queenside by targeting b2 immediately."
+    },
+    {
+      "eco": "E60",
+      "name": "King's Indian Defense",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Nc3",
+        "Bg7",
+        "e4",
+        "d6",
+        "Nf3",
+        "O-O",
+        "Be2",
+        "e5"
+      ],
+      "counter_to": "1.d4",
+      "plan": "Hypermodern counter: lets White build a big center, then undermines it with ...e5 and kingside attack."
+    },
+    {
+      "eco": "E20",
+      "name": "Nimzo-Indian Defense",
+      "side": "black",
+      "style": "positional",
+      "moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nc3",
+        "Bb4",
+        "e3",
+        "O-O",
+        "Bd3",
+        "d5",
+        "Nf3",
+        "c5"
+      ],
+      "counter_to": "1.d4 2.c4 3.Nc3",
+      "plan": "Pins the Nc3 knight to control e4 and threaten doubled pawns."
+    },
+    {
+      "eco": "A10",
+      "name": "English Opening",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "c4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Nf3",
+        "Nc6",
+        "g3",
+        "d5",
+        "cxd5",
+        "Nxd5",
+        "Bg2"
+      ],
+      "counter_to": "1...e5",
+      "plan": "Reversed Sicilian with an extra tempo; controls d5 from the flank and builds flexible setups."
+    },
+    {
+      "eco": "A04",
+      "name": "Reti Opening",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "Nf3",
+        "d5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bg4",
+        "d3",
+        "Nbd7"
+      ],
+      "counter_to": "1...d5",
+      "plan": "Flexible hypermodern development fighting the center from afar with Bg2."
+    },
+    {
+      "eco": "D08",
+      "name": "Albin Countergambit vs Queen's Gambit",
+      "side": "black",
+      "style": "tactical",
+      "moves": [
+        "d4",
+        "d5",
+        "c4",
+        "e5",
+        "dxe5",
+        "d4",
+        "Nf3",
+        "Nc6"
+      ],
+      "counter_to": "Queen's Gambit (2.c4)",
+      "plan": "Sharp counter that cramps White's center with a wedge pawn on d4."
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit Refutation",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "d4",
+        "e5",
+        "dxe5",
+        "Nc6",
+        "Nf3",
+        "Qe7",
+        "Bf4",
+        "Qb4+",
+        "Bd2",
+        "Qxb2",
+        "Nc3"
+      ],
+      "counter_to": "Englund Gambit (1...e5)",
+      "plan": "Accepts the pawn and develops with huge tempo against Black's premature queen raid.",
+      "bad_plies": [
+        1
+      ]
+    },
+    {
+      "eco": "A00",
+      "name": "Polish / Orangutan Opening",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "b4",
+        "e5",
+        "Bb2",
+        "Bxb4",
+        "Bxe5",
+        "Nf6",
+        "Nf3",
+        "O-O",
+        "e3"
+      ],
+      "counter_to": "Flank surprise (1.b4)",
+      "plan": "Fianchettoes the dark-squared bishop to Bb2 aiming directly at e5 and g7."
+    },
+    {
+      "eco": "A00",
+      "name": "Anti-Polish (e5 Counter)",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "b4",
+        "e5",
+        "Bb2",
+        "f6",
+        "b5",
+        "d5",
+        "e3",
+        "Be6"
+      ],
+      "counter_to": "Polish / Orangutan (1.b4)",
+      "plan": "Claims the full center immediately with ...e5 and blunts Bb2 with ...f6 and ...d5."
+    },
+    {
+      "eco": "A02",
+      "name": "Bird's Opening",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "f4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "g6",
+        "b3",
+        "Bg7",
+        "Bb2"
+      ],
+      "counter_to": "Flank control of e5 (1.f4)",
+      "plan": "Controls e5 with the f-pawn, aiming for a reversed Dutch attack."
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "b3",
+        "e5",
+        "Bb2",
+        "Nc6",
+        "e3",
+        "Nf6",
+        "Bb5",
+        "Bd6"
+      ],
+      "counter_to": "Hypermodern flank (1.b3)",
+      "plan": "Pressures the center from b2 with flexible development."
+    },
+    {
+      "eco": "A00",
+      "name": "King's Fianchetto (Benko Opening)",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "g3",
+        "d5",
+        "Bg2",
+        "Nf6",
+        "Nf3",
+        "c6",
+        "O-O"
+      ],
+      "counter_to": "Flexible flank (1.g3)",
+      "plan": "Early kingside fianchetto aiming to castle safely and strike the center later."
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet (Dunst) Opening",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "Nc3",
+        "d5",
+        "e4",
+        "d4",
+        "Nce2",
+        "e5",
+        "Ng3"
+      ],
+      "counter_to": "1.Nc3",
+      "plan": "Flexible knight opening that often transposes into Vienna or Nimzowitsch lines."
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "fxe5",
+        "Nxe4",
+        "Nf3"
+      ],
+      "counter_to": "1...e5",
+      "plan": "Delays Nf3 to prepare a sharp f4 strike on the kingside."
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "e5",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5",
+        "h4",
+        "g4",
+        "Ne5"
+      ],
+      "counter_to": "1...e5",
+      "plan": "Sacrifices the f-pawn to open the f-file and build a dominant center."
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "Be2",
+        "O-O"
+      ],
+      "counter_to": "1.e4",
+      "plan": "Invites White to build a big pawn center, then undermines it with ...Bg7 and ...c5/...e5."
+    },
+    {
+      "eco": "B06",
+      "name": "Modern Defense",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "e4",
+        "g6",
+        "d4",
+        "Bg7",
+        "Nc3",
+        "d6",
+        "Nf3",
+        "a6"
+      ],
+      "counter_to": "1.e4",
+      "plan": "Hypermodern fianchetto delaying ...Nf6 to stay flexible."
+    },
+    {
+      "eco": "B02",
+      "name": "Alekhine's Defense",
+      "side": "black",
+      "style": "tactical",
+      "moves": [
+        "e4",
+        "Nf6",
+        "e5",
+        "Nd5",
+        "d4",
+        "d6",
+        "Nf3",
+        "Bg4"
+      ],
+      "counter_to": "1.e4",
+      "plan": "Provokes White's pawns forward to attack them later as overextended targets."
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3",
+        "Be7"
+      ],
+      "counter_to": "1.e4 2.Nf3",
+      "plan": "Solid central defense preparing ...Be7, ...O-O, and active piece play."
+    },
+    {
+      "eco": "C42",
+      "name": "Petrov Defense (Classical)",
+      "side": "black",
+      "style": "solid",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nf6",
+        "Nxe5",
+        "d6",
+        "Nf3",
+        "Nxe4",
+        "d4",
+        "d5"
+      ],
+      "counter_to": "1.e4 2.Nf3",
+      "plan": "Symmetrical counterattack on e4 that reliably equalizes."
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "d4",
+        "f5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "e6",
+        "Nf3",
+        "Be7",
+        "O-O",
+        "O-O"
+      ],
+      "counter_to": "1.d4",
+      "plan": "Fights for the e4 square immediately and builds kingside attacking chances."
+    },
+    {
+      "eco": "A43",
+      "name": "Benoni Defense",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "d4",
+        "c5",
+        "d5",
+        "e6",
+        "c4",
+        "exd5",
+        "cxd5",
+        "d6",
+        "Nc3",
+        "g6"
+      ],
+      "counter_to": "1.d4",
+      "plan": "Creates an asymmetric queenside pawn majority for dynamic counterplay."
+    },
+    {
+      "eco": "D80",
+      "name": "Grunfeld Defense",
+      "side": "black",
+      "style": "aggressive",
+      "moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Nc3",
+        "d5",
+        "cxd5",
+        "Nxd5",
+        "e4",
+        "Nxc3",
+        "bxc3",
+        "Bg7"
+      ],
+      "counter_to": "1.d4 2.c4 3.Nc3",
+      "plan": "Strikes directly at White's big center with ...Bg7 and ...c5."
+    },
+    {
+      "eco": "A00",
+      "name": "Van't Kruijs Opening (Uncommon)",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "e3",
+        "d5",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "Bd3"
+      ],
+      "counter_to": "1.e3",
+      "plan": "Quiet, flexible start that opens the f1 bishop and often transposes to Queen's Pawn or reversed French lines."
+    },
+    {
+      "eco": "A00",
+      "name": "Grob's Attack (Uncommon)",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "g4",
+        "d5",
+        "Bg2",
+        "Bxg4",
+        "c4",
+        "c6"
+      ],
+      "counter_to": "1.g4",
+      "plan": "Ultra-sharp gambit targeting the long diagonal; Black counters cleanly with 1...d5 and solid development.",
+      "bad_plies": [
+        0
+      ]
+    },
+    {
+      "eco": "A00",
+      "name": "Desprez / Kadas Opening (Uncommon)",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "h4",
+        "d5",
+        "d4",
+        "Nf6",
+        "Bf4"
+      ],
+      "counter_to": "1.h4",
+      "plan": "Uncommon flank push grabbing kingside space; counter centrally with ...d5 and ...e5."
+    },
+    {
+      "eco": "A00",
+      "name": "Saragossa Opening (Uncommon)",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "c3",
+        "d5",
+        "d4",
+        "Nf6",
+        "Nf3"
+      ],
+      "counter_to": "1.c3",
+      "plan": "Reversed Caro-Kann setup preparing d4 with low risk."
+    },
+    {
+      "eco": "A00",
+      "name": "Anderssen's Opening (Uncommon)",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "a3",
+        "e5",
+        "c4",
+        "Nf6",
+        "Nc3"
+      ],
+      "counter_to": "1.a3",
+      "plan": "Waiting move intending a reversed Sicilian or c4 setup with a3 already played."
+    },
+    {
+      "eco": "A00",
+      "name": "Mieses Opening (Uncommon)",
+      "side": "white",
+      "style": "solid",
+      "moves": [
+        "d3",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "g3"
+      ],
+      "counter_to": "1.d3",
+      "plan": "Flexible slow start resembling a King's Indian Attack."
+    },
+    {
+      "eco": "A00",
+      "name": "Clemenz Opening (Uncommon)",
+      "side": "white",
+      "style": "positional",
+      "moves": [
+        "h3",
+        "e5",
+        "c4",
+        "Nf6",
+        "Nc3"
+      ],
+      "counter_to": "1.h3",
+      "plan": "Prophylactic pawn move preventing ...Bg4/...Ng4 while yielding central initiative."
+    },
+    {
+      "eco": "A00",
+      "name": "Ware Opening (Uncommon)",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "a4",
+        "e5",
+        "d4",
+        "exd4"
+      ],
+      "counter_to": "1.a4",
+      "plan": "Flank thrust trying to activate Ra1 early; Black stays better by seizing the center with ...e5 and ...d5."
+    },
+    {
+      "eco": "A00",
+      "name": "Barnes Opening (Uncommon)",
+      "side": "white",
+      "style": "tactical",
+      "moves": [
+        "f3",
+        "e5",
+        "e4",
+        "Nf6"
+      ],
+      "counter_to": "1.f3",
+      "plan": "Weakens the kingside early; Black should take the center with ...e5 and ...d5.",
+      "bad_plies": [
+        0
+      ]
+    },
+    {
+      "eco": "A00",
+      "name": "Durkin / Sodium Attack (Uncommon)",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "Na3",
+        "e5",
+        "Nc4",
+        "Nc6"
+      ],
+      "counter_to": "1.Na3",
+      "plan": "Offbeat knight jump to the rim; Black seizes space with ...e5 and ...d5.",
+      "bad_plies": [
+        0
+      ]
+    },
+    {
+      "eco": "A00",
+      "name": "Amar / Paris Opening (Uncommon)",
+      "side": "white",
+      "style": "aggressive",
+      "moves": [
+        "Nh3",
+        "d5",
+        "g3",
+        "e5"
+      ],
+      "counter_to": "1.Nh3",
+      "plan": "Eccentric knight development preparing f3/Nf2; counter straight through the center with ...d5 and ...e5.",
+      "bad_plies": [
+        0
+      ]
+    }
+  ]
+}
