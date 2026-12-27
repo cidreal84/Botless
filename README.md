@@ -51,6 +51,14 @@ python3 cpp.py watch.py
 
 If Stockfish isn't on your `PATH`, `watch.py` will prompt you to pick the executable (or set the `STOCKFISH_PATH` environment variable).
 
+### Windows Test Setup
+
+1. Install Python 3.9+ with the **Add to PATH** and **tcl/tk** options enabled.
+2. Open PowerShell and run `py -m pip install chess`.
+3. Download or clone this repository.
+4. Run `py play.py` to use the Python engine, or `py cpp.py play.py` to build and use the C++ engine.
+5. If C++ builds are unavailable, download `botless_cpp.exe` from the repository's **Actions** artifacts and place it beside `cpp.py`.
+
 ### Run CLI Matches
 
 ```bash
@@ -78,21 +86,19 @@ Drop screenshots of `play.py` or `watch.py` into `assets/` and link them here:
 ## Project Layout
 
 ```text
-Botless/
-├── assets/
-│   └── banner.jpg        # Repository banner
-├── botless.cpp           # C++17 UCI chess engine
-├── cpp.py                # Builds & launches watch.py / play.py with C++ engine
-├── engine.py             # Python UCI engine (with multiprocessing root search)
-├── gui.py                # Modern dark-slate Tkinter board & animations
-├── play.py               # Play against Botless + teach mode
-├── watch.py              # Watch Botless vs. Stockfish with clocks
-├── match.py              # Headless CLI matches vs. Stockfish
-├── book.py               # Opening book, identification & PGN learning
-├── openings_data.json    # Curated standard openings
-├── wild_openings.json    # Botless signature openings
-├── opening_stats.json    # Learned W/D/L opening statistics
-├── lessons.json          # User-taught moves
-├── LICENSE               # MIT License
-└── .github/workflows/    # Auto-builds Windows, macOS & Linux C++ binaries
+assets/
+├── banner.jpg            # Repository banner
+botless.cpp               # C++17 UCI chess engine
+cpp.py                    # Builds & launches watch.py / play.py with C++ engine
+engine.py                 # Python UCI engine (with multiprocessing root search)
+gui.py                    # Modern dark-slate Tkinter board & animations
+play.py                   # Play against Botless + teach mode
+watch.py                  # Watch Botless vs. Stockfish with clocks
+match.py                  # Headless CLI matches vs. Stockfish
+book.py                   # Opening book, identification & PGN learning
+openings_data.json        # Curated standard openings
+wild_openings.json        # Botless signature openings
+opening_stats.json        # Learned W/D/L opening statistics
+lessons.json              # User-taught moves
+LICENSE                   # MIT License
 ```
